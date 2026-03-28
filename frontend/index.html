@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Getränkeverwaltung</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <!-- Navigation (wird per JS ein-/ausgeblendet) -->
+  <nav id="navbar" class="navbar hidden">
+    <div class="nav-brand">🥤 Getränke</div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#dashboard"   class="nav-link">Dashboard</a></li>
+      <li><a href="#consume"     class="nav-link">Entnehmen</a></li>
+      <li><a href="#stocks"      class="nav-link">Bestand</a></li>
+      <li><a href="#my-history"  class="nav-link">Meine Buchungen</a></li>
+      <!-- Nur für Admins -->
+      <li class="admin-only hidden"><a href="#admin-drinks"    class="nav-link">Getränke</a></li>
+      <li class="admin-only hidden"><a href="#admin-purchases" class="nav-link">Wareneingang</a></li>
+      <li class="admin-only hidden"><a href="#admin-movements" class="nav-link">Umlagerung</a></li>
+      <li class="admin-only hidden"><a href="#admin-reports"   class="nav-link">Auswertung</a></li>
+      <li class="admin-only hidden"><a href="#admin-users"     class="nav-link">Benutzer</a></li>
+      <li><a href="#" id="logoutLink" class="nav-link nav-logout">Abmelden</a></li>
+    </ul>
+  </nav>
+
+  <!-- Haupt-Inhaltsbereich – wird per JS befüllt -->
+  <main id="app" class="container"></main>
+
+  <!-- Toast-Benachrichtigungen -->
+  <div id="toast-container"></div>
+
+  <!-- JS-Module laden -->
+  <script src="/js/api.js"></script>
+  <script src="/js/pages/login.js"></script>
+  <script src="/js/pages/dashboard.js"></script>
+  <script src="/js/pages/stocks.js"></script>
+  <script src="/js/pages/consume.js"></script>
+  <script src="/js/pages/my-history.js"></script>
+  <script src="/js/pages/admin-drinks.js"></script>
+  <script src="/js/pages/admin-purchases.js"></script>
+  <script src="/js/pages/admin-movements.js"></script>
+  <script src="/js/pages/admin-reports.js"></script>
+  <script src="/js/pages/admin-users.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>
